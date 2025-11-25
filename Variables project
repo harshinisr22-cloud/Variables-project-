@@ -1,0 +1,21 @@
+# Project 1: Basic Info Card
+name = "bhoomika"
+age = 20
+address = "banglore"
+pincode = 560091
+print(name)
+print(age)
+print(address)
+print(pincode)
+
+# Project 2: Simple Math Calculator
+num1 = 34
+num2 = 78
+print(num1 + num2, num1 - num2, num1 * num2, num1 / num2)
+
+# Project 3: Daily Routine
+wake_up = 6
+breakfast = 8
+study = 10
+minireport = (wake_up, breakfast, study)
+print(minireport)
